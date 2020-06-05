@@ -6,12 +6,12 @@ LiveDeck Comes with a variety of pre-designed templates with different types of 
 ## Title Layout
 The title layout template is a simple layout with a large title aligned left and aligned centered vertically.
 
-##2 Column Layout
+## 2 Column Layout
 The 2 column template layouts out your title, text, and/or an image in *2* columns. 
 
-##3 Column Layout
+## 3 Column Layout
 The 3 column template layouts out your title, text, and/or an image in *3* columns. 
 
-##4 Column Layout
+## 4 Column Layout
 The 4 column template layouts out your title, text, and/or an image in *4* columns. 
 
