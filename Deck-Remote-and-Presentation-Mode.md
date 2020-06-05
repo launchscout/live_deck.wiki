@@ -1,5 +1,7 @@
 # Deck Remote and Presentation Mode
 
+![](https://github.com/gaslight/live_deck/blob/master/assets/static/images/live-deck-sample-1.jpg?raw=true=250x)
 ## Mobile Remote
 
+![](https://github.com/gaslight/live_deck/raw/master/assets/static/images/live-deck-sample-3.jpg?raw=true=250x)
 ## Presentation Mode
