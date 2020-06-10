@@ -15,8 +15,6 @@ The title layout template is a simple layout with a large title aligned left and
 ### 2 Column Layout
 The 2 column template layouts out your title, text, and/or an image in **2** columns. 
 
-![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-11.jpg?raw=true=250x "Title Template Example")
-
 ### 3 Column Layout
 The 3 column template layouts out your title, text, and/or an image in **3** columns. 
 
@@ -47,10 +45,8 @@ The right asides template has an asides element on the right side that can inclu
 
 ![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-09.jpg?raw=true=250x "Right Asides Template Example")
 
-### Right Asides Layout
-The right asides template has an asides element on the right side that can include an image and a limited amount of text.
-
-![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-11.jpg?raw=true=250x "Title Template Example")
+### Code Example Layout
+The code example template includes markup with a code element and syntax highlighting.
 
 ### Quote Layout
 The quote template is a standard template that includes a blockquote with an author image.
