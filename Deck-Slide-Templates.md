@@ -9,6 +9,7 @@ Each template is styled HTML elements that can be edit and adjusted however you 
 
 ### Title Layout
 The title layout template is a simple layout with a large title aligned left and aligned centered vertically.
+![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-11.jpg?raw=true=250x "Title Template Example")
 
 ### 2 Column Layout
 The 2 column template layouts out your title, text, and/or an image in **2** columns. 
