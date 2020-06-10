@@ -2,26 +2,26 @@
 # Beautiful Templates
 LiveDeck Comes with a variety of pre-designed templates with different types of layouts. A deck theme will change the color and typography of a slide, but the template layout will stay the same.
 
-Each template is styled HTML elements that can be edit and adjusted however you like.
+Each template is styled HTML elements that can be edited and adjusted however you like.
 
 
 ## Template Layouts
 
 ### Title Layout
-The title layout template is a simple layout with a large title aligned left and aligned centered vertically.
+The title layout template is a simple layout with a large title aligned left and centered vertically.
 
 ![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-11.jpg?raw=true=250x "Title Template Example")
 
 ### 2 Column Layout
-The 2 column template layouts out your title, text, and/or an image in **2** columns. 
+The 2-column template lays out your title, text, and/or an image in **2** columns. 
 
 ### 3 Column Layout
-The 3 column template layouts out your title, text, and/or an image in **3** columns. 
+The 3-column template lays out your title, text, and/or an image in **3** columns. 
 
 ![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-10.jpg?raw=true=250x "3 Column Template Example")
 
 ### 4 Column Layout
-The 4 column template layouts out your title, text, and/or an image in **4** columns. 
+The 4-column template lays out your title, text, and/or an image in **4** columns. 
 
 ![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-01.jpg?raw=true=250x "4 Column Template Example")
 
@@ -51,20 +51,20 @@ The code example template includes markup with a code element and syntax highlig
 ### Quote Layout
 The quote template is a standard template that includes a blockquote with an author image.
 
-![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-08.jpg?raw=true=250x "Quote Template Template Example")
+![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-08.jpg?raw=true=250x "Quote Template Example")
 
 ### Alternative Quote Layout
-The quote template is a template that highlights an author's image over a blockquote.
+The alternative quote template is a template that highlights an author's image over a blockquote.
 
 ![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-06.jpg?raw=true=250x "Alternative Quote Template Example")
 
 ### Side Image Layout
-The side image template is a 2 column layout that includes an image that can be to the left or right of the type. Change the image alignment by putting the IMG tag below or above the type in the HTML. 
+The side image template is a 2-column layout that includes an image that can be to the left or right of the type. Change the image alignment by putting the IMG tag below or above the type in the HTML. 
 
 ![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-05.jpg?raw=true=250x "Side Image Template Example")
 
 ### Side Full Image Layout
-The side image template is a 2 column layout that includes an image that fills the height on half of the slide. Change the image alignment by putting the IMG tag below or above the type in the HTML. 
+The side full image template is a 2-column layout that includes an image that fills the height on half of the slide. Change the image alignment by putting the IMG tag below or above the type in the HTML. 
 
 ![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-03.jpg?raw=true=250x "Side Full Image Template Example")
 
