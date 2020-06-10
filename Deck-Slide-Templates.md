@@ -25,7 +25,7 @@ The 3 column template layouts out your title, text, and/or an image in **3** col
 ### 4 Column Layout
 The 4 column template layouts out your title, text, and/or an image in **4** columns. 
 
-![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-11.jpg?raw=true=250x "Title Template Example")
+![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-01.jpg?raw=true=250x "4 Column Template Example")
 
 ### Page Split Layout
 The page-split template divides the page into **2** columns with visual contrast between the 2 sections.
@@ -35,12 +35,7 @@ The page-split template divides the page into **2** columns with visual contrast
 ### Bullet List Layout
 The bullet list template is a standard template that includes a list with bullet points.
 
-![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-11.jpg?raw=true=250x "Title Template Example")
-
-### Bullet List Layout
-The bullet list template is a standard template that includes a list with bullet points.
-
-![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-11.jpg?raw=true=250x "Title Template Example")
+![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-02.jpg?raw=true=250x "Bullet List Template Example")
 
 ### Left Asides Layout
 The left asides template has an asides element on the left side that can include an image and a limited amount of text.
@@ -75,7 +70,7 @@ The side image template is a 2 column layout that includes an image that can be 
 ### Side Full Image Layout
 The side image template is a 2 column layout that includes an image that fills the height on half of the slide. Change the image alignment by putting the IMG tag below or above the type in the HTML. 
 
-![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-11.jpg?raw=true=250x "Title Template Example")
+![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/template-03.jpg?raw=true=250x "Side Full Image Template Example")
 
 ### Full Image Layout
 The full image template includes a background image with an overlay and the slide content on top.
