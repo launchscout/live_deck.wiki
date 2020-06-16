@@ -13,7 +13,7 @@ The deck theme applies styles to your deck for backgrounds, colors, and fonts. T
 ### Live Deck Theme
 **Theme config file name**: `"theme-live-deck.css"`
 
-####Slide background options
+**Slide background options**
 **Light Raibow**: `"back--1"` **Full Color**: `"back--2"` **Dark Raibows**: `"back--3"`
 
 ![alt text](https://cdn.dribbble.com/users/1362099/screenshots/11919109/media/dd79ee396d6eb30baa9b50a1a1cce289.jpg?raw=true=250x "Live Deck Default Slide Theme")
@@ -21,7 +21,7 @@ The deck theme applies styles to your deck for backgrounds, colors, and fonts. T
 ### Crimson Commandline Theme
 **Theme config file name**:`"theme-crimson-command.css"`
 
-####Slide background options
+**Slide background options**
 **Light Raibow**: `"back--1"` **Full Color**: `"back--2"` **Dark Raibows**: `"back--3"`
 
 ![alt text](https://user-images.githubusercontent.com/1641169/78387177-e5e47200-75ac-11ea-8292-e4ee09d473da.png?raw=true=250x "Live Deck Default Slide Theme")
