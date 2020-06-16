@@ -14,7 +14,7 @@ The deck theme applies styles to your deck for backgrounds, colors, and fonts. T
 
 `"theme-live-deck.css"`
 
-![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/live-deck-sample-2.jpg?raw=true=250x "Live Deck Default Slide Theme")
+![alt text](https://cdn.dribbble.com/users/1362099/screenshots/11919109/media/dd79ee396d6eb30baa9b50a1a1cce289.jpg?raw=true=250x "Live Deck Default Slide Theme")
 
 ### Crimson Commandline Theme
 
