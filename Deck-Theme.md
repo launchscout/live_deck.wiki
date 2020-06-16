@@ -1,6 +1,10 @@
 # Deck Theme
 
 ## Setting Your Deck Theme
+'@spec theme() :: String.t()
+  def theme do
+    "theme-cobalt.css"
+  end'
 
 ## Theme Options
 
