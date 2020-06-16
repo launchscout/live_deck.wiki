@@ -3,7 +3,7 @@
 ## Setting Your Deck Theme
 The deck theme applies styles to your deck for backgrounds, colors, and fonts. The theme is configured in the lib/live_deck/presentations/config.ex file.
 
-`@spec theme() :: String.t()<br />
+`@spec theme() :: String.t()
   def theme do
     "theme-live-deck.css"
   end`
