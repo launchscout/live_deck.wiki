@@ -36,3 +36,10 @@ The deck theme applies styles to your deck for backgrounds, colors, and fonts. T
 **Dark Cobalt**: `"back--1"` **Blue Cobalt**: `"back--2"` **Light Cobalt**: `"back--3"`
 
 ![alt text](https://cdn.dribbble.com/users/1362099/screenshots/12095537/media/79648903816bc081ea80fcdfffd12114.jpg?raw=true=250x "Live Deck Cobalt Slide Theme")
+
+### Pohō Theme
+**Theme config file name**:`"theme-poho.css"`
+
+**Slide Background Options**
+
+**Dark No Blobs**: `"back--1"` **Colorful Blobs**: `"back--2"` **Bright Blobs**: `"back--3"`
