@@ -43,3 +43,5 @@ The deck theme applies styles to your deck for backgrounds, colors, and fonts. T
 **Slide Background Options**
 
 **Dark No Blobs**: `"back--1"` **Colorful Blobs**: `"back--2"` **Bright Blobs**: `"back--3"`
+
+![alt text](https://github.com/gaslight/live_deck/raw/master/assets/static/images/poho-theme.gif?raw=true=250x "Live Deck Cobalt Slide Theme")
